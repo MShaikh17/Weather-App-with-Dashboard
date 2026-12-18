@@ -4,45 +4,58 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>Weather App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Huninn&display=swap"
       rel="stylesheet"
     />
 
+    <!-- Weather Icons -->
     <link
       href="https://cdn.jsdelivr.net/npm/qweather-icons@1.3.2/font/qweather-icons.css"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="style.css" />
-    <title>Weather App</title>
+    <!-- JavaScript -->
+    <script src="main.js" defer></script>
   </head>
 
   <body>
-    <script src="main.js"></script>
-
     <div class="container">
-      <div.search-box>
-        <i class="qi-101"></i>
+      <!-- Search Box -->
+      <div class="search-box">
         <input type="text" placeholder="Enter location name" />
-        <button class="search-btn">Search</button>
-      </div.search-box>
 
+        <button class="search-btn">Search</button>
+      </div>
+
+      <!-- location not found -->
       <div class="not-found">
         <p>Location not found</p>
       </div>
 
+      <!-- Weather Information -->
       <div class="weather-box">
-        <img src="node_modules/qweather-icons\icons\2155.svg" />
+        <img src="" alt="Weather icon" />
+
         <p class="temperature"></p>
+
         <p class="description"></p>
       </div>
 
+      <!-- Weather Details -->
       <div class="weather-details">
+        <!-- Humidity -->
         <div class="humidity">
-          <img src="node_modules/qweather-icons\icons\2120.svg" />
+          <img src="icons/2120.svg" alt="Humidity icon" />
           <div class="text">
             <span></span>
             <p>Humidity</p>
@@ -50,13 +63,21 @@
         </div>
       </div>
 
+      <!-- Wind Speed -->
       <div class="wind">
-        <div class="humidity">
-          <img src="node_modules/qweather-icons\icons\2208.svg" />
-          <div class="text">
-            <span></span>
-            <p>Wind Speed</p>
-          </div>
+        <img src="icons/2208.svg" alt="Wind icon" />
+        <div class="text">
+          <span></span>
+          <p>Wind Speed</p>
+        </div>
+      </div>
+
+      <!-- Rain -->
+      <div class="rain">
+        <img src="icons/310.svg" alt="Rain icon" />
+        <div class="text">
+          <span></span>
+          <p>Rain</p>
         </div>
       </div>
     </div>
