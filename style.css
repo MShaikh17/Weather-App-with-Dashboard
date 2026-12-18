@@ -1,3 +1,4 @@
+/* General Reset */
 * {
     margin: 0;
     padding: 0;
@@ -6,39 +7,181 @@
     box-sizing: border-box;
 }
 
+/* Body */
 body {
     font-family: "Huninn", sans-serif;
-    height: 100%;
+    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #D8DFDE;
+    background-color: #0B143D;
 }
 
+/* Container */
 .container {
     position: relative;
-    width: 50em;
-    height: 20em;
-    padding: 20px, 20px;
+    width: 500px;
+    max-width: 95%;
+    min-height: 105px;
+    padding: 20px 30px;
     overflow: hidden;
-    background-color: #fff;
+    background-color: white;
     border-radius: 18px;
     font-family: "Huninn", sans-serif;
-    transition: 0.6s ease-out;
+    transition: height 0.6s ease-out;
 }
 
+/* Search Box */
 .search-box {
+    position: relative;
     width: 100%;
-    height: min-content;
+    height: max-content;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border: 2px solid;
+    border-radius: 8px;
+    border-color: blue;
+    gap: 10px;
+    padding: 10px 0;
 }
 
+/* Search Input */
+.search-box input {
+    width: 100%;
+    min-width: 0;
+    height: 1.5em;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-left: 15px;
+    color: #000000;
+}
+
+/* Search Placeholder */
 .search-box input::placeholder {
-    font-size: 20px;
-    font-weight: 400px;
-    font-family: "Huninn", sans-serif;
-    color: steelblue;
+    font-size: 1em;
+    font-weight: 500;
+    color: #929292;
     text-transform: capitalize;
+}
+
+/* Search Button */
+.search-box button {
+    cursor: pointer;
+    min-width: 70px;
+    height: 2rem;
+    padding: 0 10px;
+    color: white;
+    background-color: #4F37B8;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+/* Search Button Hover */
+.search-box button:hover {
+    color: lavender;
+    background-color: #3C3364;
+}
+
+/* Weather Box */
+.weather-box {
+    text-align: center;
+}
+
+/* Hide weather information at beginning */
+.weather-box,
+.weather-details {
+    display: none;
+}
+
+/* Weather Image */
+.weather-box img {
+    display: block;
+    width: 60%;
+    max-width: 180px;
+    margin: 30px auto 0;
+}
+
+/* Hide image until JS assigns a source */
+.weather-box img:not([src]),
+.weather-box img[src=""] {
+    display: none;
+}
+
+/* Temperature */
+.weather-box .temperature {
+    position: relative;
+    color: #0B143D;
+    font-size: 4rem;
+    font-weight: 300;
+    margin-top: 20px;
+}
+
+/* Temperature Units */
+.weather-box .temperature span {
+    position: relative;
+    margin: 4px;
+    font-size: 1.5rem;
+}
+
+/* Weather Description */
+.weather-box .description {
+    color: #06283D;
+    font-size: 22px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Weather Details */
+.weather-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Humidity, Wind and Rain */
+.weather-details .humidity,
+.weather-details .wind,
+.weather-details .rain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    min-height: 100px;
+    gap: 10px;
+    text-align: center;
+}
+
+/* Icons */
+.weather-details img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Text */
+.weather-details .text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Values */
+.weather-details span {
+    color: #06283D;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* Labels */
+.weather-details p {
+    color: #06283D;
+    font-size: 14px;
+    font-weight: 500;
 }
